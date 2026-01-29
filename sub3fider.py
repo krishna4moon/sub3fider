@@ -67,8 +67,7 @@ class Sub3fider:
             'errors': 0
         }
         
-        # Load wordlists
-        self.wordlists = self.load_wordlists()
+
         
         # Setup user agents
         self.user_agents = [
@@ -125,7 +124,10 @@ class Sub3fider:
             '{suffix}-{prefix}.{domain}',
             '{suffix}_{prefix}.{domain}'
         ]
-        
+                     
+        # Load wordlists
+        self.wordlists = self.load_wordlists()
+                     
         print(f"{Fore.CYAN}┌─────────────────────────────────────────────┐{Style.RESET_ALL}")
         print(f"{Fore.CYAN}│           {Fore.YELLOW}SUB3FIDER v2.0{Fore.CYAN} - Advanced Enumeration  │{Style.RESET_ALL}")
         print(f"{Fore.CYAN}└─────────────────────────────────────────────┘{Style.RESET_ALL}")
@@ -1089,4 +1091,5 @@ Examples:
             traceback.print_exc()
 
 if __name__ == '__main__':
+
     main()
